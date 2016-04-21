@@ -4,9 +4,9 @@ User stories indicate various features and scenarios that different users may ex
 
 _1. A user can search models by attribute (eg. city -- name, population, country, etc.)_
 
-Estimate:
+Estimate: 5
 
-Actual:
+Actual: 13
 
 ![](http://i.imgur.com/d7Rg8mJ.png)
 
@@ -14,9 +14,9 @@ Actual:
 
 _2. A user can sort models by attribute_
 
-Estimate:
+Estimate: 2
 
-Actual:
+Actual: 1
 
 ![](http://i.imgur.com/OLRzF4U.png)
 
@@ -24,9 +24,9 @@ Actual:
 
 _3. A user can view images of a model_
 
-Estimate:
+Estimate: 0.5
 
-Actual:
+Actual: 0.5
 
 ![](http://i.imgur.com/yx2Jfcr.png)
 
@@ -34,9 +34,9 @@ Actual:
 
 4. A user can click a city to view restaurants/attractions in that city
 
-Estimate:
+Estimate: 3
 
-Actual:
+Actual: 4
 
 ![](http://i.imgur.com/rlZLcGx.jpg)
 
@@ -44,9 +44,9 @@ Actual:
 
 5. A user can click a particular restaurant/attraction to view details about it (eg. rating, city, category)
 
-Estimate:
+Estimate: 2
 
-Actual:
+Actual: 1.5
 
 ![](http://i.imgur.com/ecvATfM.png)
 
@@ -54,17 +54,17 @@ Actual:
 
 6. A user can browse on a mobile device
 
-Estimate:
+Estimate: 3
 
-Actual:
+Actual: 2
 
 ***
 
 7. A user can access a model from any page (eg. navigation bar)
 
-Estimate:
+Estimate: 0.5
 
-Actual:
+Actual: 0.5
 
 ![](http://i.imgur.com/KNJ7YvK.png)
 
@@ -72,9 +72,9 @@ Actual:
 
 8. Pages will re-size and adjust to browser width
 
-Estimate:
+Estimate: 2
 
-Actual:
+Actual: 1
 
 ![](http://i.imgur.com/43uIqlE.png)
 
@@ -82,9 +82,9 @@ Actual:
 
 9. A developer can run unit tests on the About page
 
-Estimate:
+Estimate: 3
 
-Actual:
+Actual: 2
 
 ![](http://i.imgur.com/ddysvg2.png)
 
@@ -92,8 +92,8 @@ Actual:
 
 10. A developer can access the model APIs
 
-Estimate:
+Estimate: 2
 
-Actual:
+Actual: 1
 
 ![](http://i.imgur.com/4ljfxdz.png)
