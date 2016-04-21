@@ -32,7 +32,7 @@ Actual: 0.5
 
 ***
 
-4. A user can click a city to view restaurants/attractions in that city
+_4. A user can click a city to view restaurants/attractions in that city_
 
 Estimate: 3
 
@@ -42,7 +42,7 @@ Actual: 4
 
 ***
 
-5. A user can click a particular restaurant/attraction to view details about it (eg. rating, city, category)
+_5. A user can click a particular restaurant/attraction to view details about it (eg. rating, city, category)_
 
 Estimate: 2
 
@@ -52,7 +52,7 @@ Actual: 1.5
 
 ***
 
-6. A user can browse on a mobile device
+_6. A user can browse on a mobile device_
 
 Estimate: 3
 
@@ -60,7 +60,7 @@ Actual: 2
 
 ***
 
-7. A user can access a model from any page (eg. navigation bar)
+_7. A user can access a model from any page (eg. navigation bar)_
 
 Estimate: 0.5
 
@@ -70,7 +70,7 @@ Actual: 0.5
 
 ***
 
-8. Pages will re-size and adjust to browser width
+_8. Pages will re-size and adjust to browser width_
 
 Estimate: 2
 
@@ -80,7 +80,7 @@ Actual: 1
 
 ***
 
-9. A developer can run unit tests on the About page
+_9. A developer can run unit tests on the About page_
 
 Estimate: 3
 
@@ -90,7 +90,7 @@ Actual: 2
 
 ***
 
-10. A developer can access the model APIs
+_10. A developer can access the model APIs_
 
 Estimate: 2
 
