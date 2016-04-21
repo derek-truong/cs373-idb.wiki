@@ -3,7 +3,6 @@ User stories indicate various features and scenarios that different users may ex
 _1. A user can search models by attribute (eg. city -- name, population, country, etc.)_
 
 Estimate:
-
 Actual:
 
 ![](http://i.imgur.com/d7Rg8mJ.png)
