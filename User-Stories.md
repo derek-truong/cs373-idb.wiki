@@ -4,7 +4,7 @@ _1. A user can search models by attribute (eg. city -- name, population, country
 Estimate:
 Actual:
 
-![](http://imgur.com/d7Rg8mJ)
+![](http://i.imgur.com/d7Rg8mJ.png)
 
 _2. A user can sort models by attribute_
 Estimate:
