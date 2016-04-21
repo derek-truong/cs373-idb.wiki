@@ -1,4 +1,4 @@
-User stories indicate various features and scenarios that different users may exercise with our application.
+User stories indicate various features and scenarios that different users may exercise with our application. Values indicate the hours estimated or actual to completion.
 
 ***
 
