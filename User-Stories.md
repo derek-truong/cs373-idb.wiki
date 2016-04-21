@@ -1,6 +1,7 @@
 User stories indicate various features and scenarios that different users may exercise with our application.
 
-1. A user can search models by attribute (eg. city -- name, population, country, etc.)
+_1. A user can search models by attribute (eg. city -- name, population, country, etc.)_
+
 2. A user can sort models by attribute
 3. A user can view images of a model
 4. A user can click a city to view restaurants/attractions in that city
